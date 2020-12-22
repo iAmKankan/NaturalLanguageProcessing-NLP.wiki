@@ -45,20 +45,6 @@ Traditional machine learning approach is described by:
 
 
 
-| Rule-based Grammar                         	| Machine Learning algorithm                	|
-|:--------------------------------------------	|:-------------------------------------------	|
-| **Advantages**                               	| **Advantages**                               	|
-| It’s easily adaptable                      	| It’s can scale effortlessly               	|
-| Simple to debug                            	| Learnability without clear programming    	|
-| Enormous training corpus not needed        	| Quick development if dataset is available 	|
-| Comprehends the language                   	| High recall coverage                      	|
-| High perfection                            	|                                           	|
-|**Disadvantages**                             	| **Disadvantages**                            	|
-| Proficient developers & linguists required 	| Training corpus with annotation needed    	|
-| Slow parser development                    	| Hard to debug                             	|
-| Moderate recall (coverage)                 	| Zero understanding of the language        	|
-
-
 **3. Deep Learning**
 
 * Recurrent Neural Networks (RNNs)
@@ -102,3 +88,14 @@ Traditional machine learning approach is described by:
     * Entity Linking,
     * dbpedia, 
     * FRED (lib) / Pikes.
+---
+### Libraries we used for NLP
+* We usually use these libraries in NLP, which are:
+  * NLTK (Natural language Tool kit)
+  * TextBlob
+  * CoreNLP
+  * Polyglot
+  * Gensim
+  * SpaCy
+  * Scikit-learn
+  * And the new one is **Megatron library** launched recently.
