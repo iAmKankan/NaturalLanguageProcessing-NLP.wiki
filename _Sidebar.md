@@ -5,7 +5,7 @@
       * [Common Python Libraries](https://github.com/iAmKankan/NaturalLanguageProcessing-NLP/wiki/Python-Libraries-for-NLP)
       * [Approaches for NLP](https://github.com/iAmKankan/NaturalLanguageProcessing-NLP/wiki/Approaches-for-NLP)
 
-2. 
+2. [Word Embedding](https://github.com/iAmKankan/NaturalLanguageProcessing-NLP/wiki/Word-Embeddings-or-Word-vectorization)
 
 
 
