@@ -4,7 +4,7 @@
 * The operation (text to number) or vectorization is done either on **"word"** or on "**character**" level.
 
 * The process of converting words into numbers are called Vectorization.
-
+---
 
 * Bag of words
 * TFIDF
