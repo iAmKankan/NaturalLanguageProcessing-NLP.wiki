@@ -6,6 +6,6 @@
 * The process of converting words into numbers are called Vectorization.
 
 
-· Bag of words
-· TFIDF
-· Word2Vec
+* Bag of words
+* TFIDF
+* Word2Vec
